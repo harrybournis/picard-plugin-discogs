@@ -1,0 +1,29 @@
+uuid = "c0e2e70a-71e3-4585-81d4-9ccd9282c2f2"
+name = "Discogs Metadata"
+description = "Fetch track producers, credits, genres, styles, and arbitrary metadata from Discogs"
+api = ["3.0"]
+interfaces = ["qt-gui"]
+authors = ["harrybournis"]
+maintainers = ["harrybournis"]
+license = "GPL-2.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
+homepage = "https://github.com/harrybournis/picard-plugin-discogs"
+report_bugs_to = "https://github.com/harrybournis/picard-plugin-discogs/issues"
+categories = ["metadata"]
+min_python_version = "3.10"
+source_locale = "en"
+
+long_description = """
+Enriches MusicBrainz releases and tracks in Picard with metadata from the **Discogs Database API**.
+
+### Features
+
+- **Out-of-the-box Track Producer Tagging**: Extracts track-level and release-level `Producer` and `Co-producer` credits (including Discogs track range specifications like `1 to 4, 7` or `A1, B2`) into Picard's standard `producer` tag.
+- **Smart Release Matching**: Uses direct Discogs URL relationships on MusicBrainz releases and release-groups first, with automatic fallback search by barcode, catalog number + label, or artist + album title.
+- **Generic Configurable Mapping Table**: Map any Discogs credit role (`role:Producer`, `role:Mixed By`, `role:Mastered By`), company role (`companies:Mastered At`), identifier (`identifiers:Barcode`), or JSON dot-path (`styles`, `genres`, `notes`, `labels.catno`, `community.rating.average`) to any Picard tag with `append`, `if_empty`, or `overwrite` modes.
+- **Tagger Script Variables**: Exposes `~discogs_*` hidden variables (`%_discogs_styles%`, `%_discogs_genres%`, `%_discogs_producers%`, `%_discogs_release_id%`, `%_discogs_notes%`, etc.) before Tagger Scripts execute.
+
+### Configuration
+
+Configure your optional Discogs Personal Access Token (recommended for 60 requests/minute rate limit) and custom tag mappings under **Options -> Plugins -> Discogs**.
+"""

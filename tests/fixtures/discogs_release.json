@@ -1,0 +1,143 @@
+{
+  "id": 249504,
+  "master_id": 96559,
+  "title": "Midnight Signals",
+  "country": "UK",
+  "year": 2021,
+  "released": "2021-09-17",
+  "uri": "https://www.discogs.com/release/249504-Aurora-Pulse-Midnight-Signals",
+  "notes": "Recorded in London and Berlin.\nMastered at Metropolis.",
+  "genres": ["Electronic", "Hip Hop"],
+  "styles": ["Synth-pop", "Instrumental"],
+  "artists": [
+    {
+      "id": 1001,
+      "name": "Aurora Pulse (2)",
+      "anv": ""
+    }
+  ],
+  "labels": [
+    {
+      "id": 895,
+      "name": "Warp Records (2)",
+      "catno": "WARP-321"
+    },
+    {
+      "id": 896,
+      "name": "Sub Label",
+      "catno": "none"
+    }
+  ],
+  "companies": [
+    {
+      "id": 266218,
+      "name": "Metropolis Mastering (2)",
+      "entity_type_name": "Mastered At"
+    },
+    {
+      "id": 82835,
+      "name": "Warp Music Ltd.",
+      "entity_type_name": "Phonographic Copyright (p)"
+    }
+  ],
+  "identifiers": [
+    {
+      "type": "Barcode",
+      "value": "0801061032128"
+    }
+  ],
+  "formats": [
+    {
+      "name": "Vinyl",
+      "qty": "1",
+      "descriptions": ["LP", "Album"]
+    }
+  ],
+  "community": {
+    "have": 840,
+    "want": 312,
+    "rating": {
+      "average": 4.56,
+      "count": 78
+    }
+  },
+  "extraartists": [
+    {
+      "id": 2001,
+      "name": "Metro Boomin (2)",
+      "anv": "Young Metro",
+      "role": "Producer [Beats, Synth], Written-By",
+      "tracks": ""
+    },
+    {
+      "id": 2002,
+      "name": "Kaytranada",
+      "anv": "",
+      "role": "Producer",
+      "tracks": "1 to 2"
+    },
+    {
+      "id": 2003,
+      "name": "Label Boss (3)",
+      "anv": "",
+      "role": "Executive-Producer",
+      "tracks": ""
+    },
+    {
+      "id": 2004,
+      "name": "A&R Suit",
+      "anv": "",
+      "role": "Producer [Executive Producer]",
+      "tracks": ""
+    },
+    {
+      "id": 2005,
+      "name": "Matt Colton",
+      "anv": "",
+      "role": "Mastered By",
+      "tracks": ""
+    }
+  ],
+  "tracklist": [
+    {
+      "position": "",
+      "type_": "heading",
+      "title": "Side One"
+    },
+    {
+      "position": "1",
+      "type_": "track",
+      "title": "Neon Horizon",
+      "duration": "3:45",
+      "extraartists": [
+        {
+          "id": 3001,
+          "name": "Floating Points (2)",
+          "anv": "Sam Shepherd",
+          "role": "Co-producer, Synth"
+        }
+      ]
+    },
+    {
+      "position": "2",
+      "type_": "track",
+      "title": "Static Rain",
+      "duration": "4:12",
+      "extraartists": [
+        {
+          "id": 3002,
+          "name": "Four Tet",
+          "anv": "",
+          "role": "Mixed By"
+        }
+      ]
+    },
+    {
+      "position": "3",
+      "type_": "track",
+      "title": "Glass Transit",
+      "duration": "5:01",
+      "extraartists": []
+    }
+  ]
+}
